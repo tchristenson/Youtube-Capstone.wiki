@@ -1,0 +1,5 @@
+<img width="1909" alt="youtube-landing-page" src="https://github.com/tchristenson/Youtube-Capstone/assets/96507169/cef867bd-8aeb-40c1-b15f-58a0dde14827">
+<img width="1892" alt="youtube-profile-page" src="https://github.com/tchristenson/Youtube-Capstone/assets/96507169/e164611c-4ac7-4bfa-9c9c-aaaebcf74146">
+<img width="1898" alt="youtube-user-profile-page" src="https://github.com/tchristenson/Youtube-Capstone/assets/96507169/bc0fb3c5-562a-48ab-9fc2-f3b467799666">
+<img width="1899" alt="youtube-video-page" src="https://github.com/tchristenson/Youtube-Capstone/assets/96507169/70fa48d6-6bc5-4581-9e4c-9b2d52ea804e">
+<img width="1901" alt="youtube-video-upload" src="https://github.com/tchristenson/Youtube-Capstone/assets/96507169/246c3836-d65d-42ba-bd82-e51511037d4a">
