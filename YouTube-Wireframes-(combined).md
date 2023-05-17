@@ -4,5 +4,7 @@
 <img width="1899" alt="youtube-video-page" src="https://github.com/tchristenson/Youtube-Capstone/assets/96507169/70fa48d6-6bc5-4581-9e4c-9b2d52ea804e">
 <img width="1901" alt="youtube-video-upload" src="https://github.com/tchristenson/Youtube-Capstone/assets/96507169/246c3836-d65d-42ba-bd82-e51511037d4a">
 <img width="918" alt="youtube-video-upload-details-page" src="https://github.com/tchristenson/Youtube-Capstone/assets/96507169/975efc86-ec87-459f-be82-a7b714aa29aa">
+<img width="938" alt="youtube-video-upload-redirect-page" src="https://github.com/tchristenson/Youtube-Capstone/assets/96507169/48b804e1-ff66-45b2-80fa-01d6c3c376a3">
 <img width="943" alt="youtube-comment-section" src="https://github.com/tchristenson/Youtube-Capstone/assets/96507169/6b422e8a-361c-4a27-b813-d1448cfb7997">
+
 
