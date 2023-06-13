@@ -7,29 +7,27 @@ YoohooTube is a video sharing website where users can upload & view videos, comm
 
 ### New account creation, log in, log out, and guest/demo login
 
-* Users can sign up, log in, and log out.
-* Users can use a demo login to try the site.
-* Users can't use certain features without logging in (like posting and commenting).
-* Logged in users are directed to their home feed where posts made by other users are shown.
-* Logged out users are directed to a splash page asking them to login again.
+* Users can sign up, log in, and log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (like posting and commenting)
+* Logged in users are directed to their home feed where posts made by other users are shown
+* Logged out users are directed to a splash page asking them to login again
 
 ### Videos
 
-* Logged in users can load videos.
+* Logged in users can upload videos
 * Logged in users can edit and delete their own videos
 * All users can view other users' posts
 
 ### Comments
 
-* Logged in users can make comments on videos.
+* Logged in users can make comments on videos
 * Logged in users can edit and delete their own comments
 * All users can view other users' comments
 
 ### AWS Implementation
 
-* When uploading a video, logged in users can upload video files of approved file extensions.
-
-## Future Features
+* When uploading a video, logged in users can upload video and image files of approved file extensions
 
 ### Playlists
 
@@ -39,20 +37,22 @@ YoohooTube is a video sharing website where users can upload & view videos, comm
 
 ### Video Likes
 
-* Logged in users can like their own videos and other user's videos.
+* Logged in users can like their own videos and other user's videos
 
 ### Search
 
-* All users can search for videos on any page of the website.
+* All users can search for videos on the website's splash page
 
 ### Subscribers
 
-* Logged in users can subscribe to other users.
+* Logged in users can subscribe to other users
 
-### Comment Likes (Likely post-graduation)
+## Future Features
 
-* Logged in users can like their own comments and other user's comments.
+### Comment Likes
 
-### Views (Likely post-graduation)
+* Logged in users can like their own comments and other user's comments
 
-* Videos would display the number of views they've received from logged-in users.
+### Views
+
+* Videos would display the number of views they've received from logged-in users
